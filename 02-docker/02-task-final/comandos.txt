@@ -2,12 +2,12 @@ João Matheus Oneta - 26/10/2026
 
 # Checando repositorio
 git branch -> Verifica se efetivamente estamos na main
-git status -> Verifica se o repositorio local esta sincronizado com repositorio remoto
-git pull -> Puxa mudancas
+git status -> Verifica se nao existe nenhuma mudanca pendente
+git pull -> Sincroniza repositorio local com remoto
 
 git checkout develop -> Muda para branch de desenvolvimento develop
-git status -> Verifica se repositorio local esta sincronizado com repositorio remoto
-git pull -> Puxa mudancas
+git status -> Verifica se nao existe nenhuma mudanca pendente
+git pull -> Sincroniza repositorio local com remoto
 
 # Conectando ao DockerHub e enviando imagens do laboratorio 1
 docker login - Me conectando ao DockerHub
