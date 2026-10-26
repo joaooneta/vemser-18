@@ -1,0 +1,44 @@
+João Matheus Oneta - 26/10/2026
+
+# Checando repositorio
+git branch -> Verifica se efetivamente estamos na main
+git status -> Verifica se o repositorio local esta sincronizado com repositorio remoto
+git pull -> Puxa mudancas
+
+git checkout develop -> Muda para branch de desenvolvimento develop
+git status -> Verifica se repositorio local esta sincronizado com repositorio remoto
+git pull -> Puxa mudancas
+
+# Conectando ao DockerHub e enviando imagens do laboratorio 1
+docker login - Me conectando ao DockerHub
+
+docker image ls -> Verifica as imagens salvas localmente
+
+docker tag minha-app:1.0 joaooneta/minha-app:1.0 -> Adicionando tag que estava faltando do laboratorio 1
+docker images -> Verificando se foi alterado corretamente
+docker push joaooneta/minha-app:1.0 -> Enviando a imagem para o dockerhub
+
+docker tag minha-app:2.0 joaooneta/minha-app:2.0 -> Adicionando tag que estava faltando do laboratorio 1
+docker images -> Verificando se foi alterado corretamente
+docker push joaooneta/minha-app:2.0 -> Enviando a imagem para o dockerhub
+
+# Executando laboratorio 2
+docker pull docker/welcome-to-docker -> Faz o download da imagem do repository do dockerhub welcome-to-docker
+docker run --detach --name welcome --publish 8080:80 docker/welcome-to-docker -> Cria um container desacoplado usando a imagem baixada para testar se tudo está correndo como esperado
+docker ps -> Verifica os containers ativos localmente
+docker rm --force welcome -> Remove o container de teste criado
+
+cd ../ -> Saindo do repositorio atual vemser-18
+git clone https://github.com/docker/getting-started-todo-app -> Clonando repositorio do tutorial para recuperar os arquivos necessários
+cd getting-started-todo-app -> Navegando ate o diretorio clonado e removendo .git do repositorio clonado para evitar possiveis conflitos com o repositorio de tasks vemser-18
+
+cd vemser-18/02-docker/02-task-final -> Navegando ate a localizacao do projeto com o arquivo compose.yaml
+docker compose up --build --detach -> Le o arquivo de especificacao da infraestrutura da aplicacao compose.yml e cria um ambiente conteinerizado, subindo a aplicacao localmente
+docker ps -> Checando se os containers foram criados como deveriam
+docker compose down --volumes -> Le o arquivo de especificacao da infraestrutura da aplicacao compose.yml e derruba a aplicacao local criada anteriormente, removendo tambem os dados, apagando os volumes criados
+
+cd ../../ -> Voltando a raiz do repositorio
+git status -> Checando alteracoes
+git add . -> Adicionando arquivos a staging area
+git commit -m "feat: implementando todo list com docker" -> Commitando nova funcionalidade implementada
+git push -> Enviando alteracoes para o repositorio remoto
