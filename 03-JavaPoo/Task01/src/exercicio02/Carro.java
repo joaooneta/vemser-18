@@ -23,4 +23,16 @@ public class Carro extends Veiculo{
     public boolean isTemArCondicionado() {
         return temArCondicionado;
     }
+
+    @Override
+    public void exibirDetalhes(){
+        System.out.println(" --- Carro ---");
+        System.out.println("Marca: " + this.getMarca());
+        System.out.println("Modelo: " + this.getModelo());
+        System.out.println("Ano: " + this.getAnoFabricacao());
+        System.out.println("Preco Base: R$ " + this.getPrecoBase());
+        System.out.println("Quantidade de Portas: " + quantidadePortas);
+        System.out.println("Tem Ar Condicionado: " + (temArCondicionado ? "Sim" : "Nao"));
+        System.out.println(" --------------- ");
+    }
 }

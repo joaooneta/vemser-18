@@ -21,4 +21,11 @@ public class Produto {
     public double calcularPrecoFinal(){
         return this.precoBase;
     }
+
+    public void exibirDetalhes(){
+        System.out.println(" --- Produto ---");
+        System.out.println("Nome: " + getNome());
+        System.out.println("Preco Base: R$ " + getPrecoBase());
+        System.out.println(" --------------- ");
+    }
 }

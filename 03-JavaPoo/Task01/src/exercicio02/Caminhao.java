@@ -22,4 +22,16 @@ public class Caminhao extends Veiculo{
     public int getQuantidadeEixos() {
         return quantidadeEixos;
     }
+
+    @Override
+    public void exibirDetalhes(){
+        System.out.println(" --- Carro ---");
+        System.out.println("Marca: " + this.getMarca());
+        System.out.println("Modelo: " + this.getModelo());
+        System.out.println("Ano: " + this.getAnoFabricacao());
+        System.out.println("Preco Base: R$ " + this.getPrecoBase());
+        System.out.println("Capacidade de Carga: " + capacidadeCargaToneladas + " TON");
+        System.out.println("Quantidade de eixos: " + quantidadeEixos + " eixos");
+        System.out.println(" --------------- ");
+    }
 }

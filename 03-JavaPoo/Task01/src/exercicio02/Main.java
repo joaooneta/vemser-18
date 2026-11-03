@@ -37,9 +37,22 @@ public class Main {
         int quantidadePortas = scannerInputUsuario.nextInt();
         scannerInputUsuario.nextLine();
 
-        System.out.println("Insira true ou false para a Presenca de Ar-Condicionado: ");
-        boolean temArCondicionado = scannerInputUsuario.nextBoolean();
-        scannerInputUsuario.nextLine();
+        boolean temArCondicionado = false;
+        boolean entradaValida = false;
+        while(!entradaValida){
+            System.out.println("Insira s(sim) ou n(nao) para a Presenca de Ar-Condicionado: ");
+            String entradaTemArCondicionado = scannerInputUsuario.nextLine().trim().toLowerCase();
+
+            if(entradaTemArCondicionado.equals("s")){
+                temArCondicionado = true;
+                entradaValida = true;
+            }else if(entradaTemArCondicionado.equals("n")){
+                temArCondicionado = false;
+                entradaValida = true;
+            }else{
+                System.out.println("Entrada invalida!");
+            }
+        }
 
         frota[0] = new Carro(marca, modelo, anoFabricacao, precoBase, quantidadePortas, temArCondicionado);
 
@@ -75,6 +88,8 @@ public class Main {
         System.out.println("---------------------------");
 
         for(int i = 0; i < frota.length; i++){
+            frota[i].exibirDetalhes();
+
             if(i == 0){
                 System.out.println("Imposto do Carro: R$" + String.format("%.2f", frota[i].calcularImposto()));
             }else{

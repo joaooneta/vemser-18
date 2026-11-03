@@ -2,7 +2,7 @@ package exercicio04;
 
 public class Main {
     public static void main(String[] args) {
-        ContaCorrente contaCorrente = new ContaCorrente("Conta Corrente", 1, 100);
+        ContaCorrente contaCorrente = new ContaCorrente("Conta Corrente", 1, 100, 100);
         ContaPoupanca contaPoupanca = new ContaPoupanca("Conta Poupanca", 2, 100);
 
         contaCorrente.sacar(50);

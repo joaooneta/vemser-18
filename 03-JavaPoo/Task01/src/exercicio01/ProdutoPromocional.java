@@ -16,4 +16,14 @@ public class ProdutoPromocional extends Produto{
     public double getDescontoFixo() {
         return this.descontoFixo;
     }
+
+    @Override
+    public void exibirDetalhes(){
+        System.out.println(" --- Produto Promocional ---");
+        System.out.println("Nome: " + getNome());
+        System.out.println("Preco Base: R$ " + getPrecoBase());
+        System.out.println("Percentual fixo de Desconto: " + getDescontoFixo() * 100 + "%");
+        System.out.println("Preco Final: R$ " + calcularPrecoFinal());
+        System.out.println(" --------------- ");
+    }
 }

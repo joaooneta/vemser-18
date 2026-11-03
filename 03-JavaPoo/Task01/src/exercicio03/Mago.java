@@ -8,18 +8,19 @@ public class Mago extends Personagem{
         this.mana = mana;
     }
 
-    public int atacar(int dano){
+    @Override
+    public void atacar(Personagem alvo, int dano){
         int custoMana = 1;
 
         if(custoMana > mana){
             System.out.println(getNome() + " nao tem mana suficiente para atacar com magia");
-            return super.atacar(dano);
+            super.atacar(alvo, dano);
         }else{
             mana = mana - custoMana;
             int danoEspecial = dano + (2 * getNivel());
-            System.out.println(getNome() + " causou " + danoEspecial + " de dano magico");
+            System.out.println(getNome() + " causou " + danoEspecial + " de dano magico ao alvo: " + alvo.getNome());
             System.out.println("Mana restante: " + mana);
-            return danoEspecial;
+            alvo.receberDano(dano);
         }
     }
 

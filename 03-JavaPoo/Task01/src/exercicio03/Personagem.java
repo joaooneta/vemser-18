@@ -21,10 +21,11 @@ public class Personagem {
         }
     }
 
-    public int atacar(int dano){
+    public void atacar(Personagem alvo, int dano){
         int danoTotal = dano * nivel;
-        System.out.println("O " + nome + " causou " + danoTotal + " de dano");
-        return danoTotal;
+        System.out.println("O " + nome + " causou " + danoTotal + " de dano ao alvo: " + alvo.getNome());
+
+        alvo.receberDano(danoTotal);
     }
 
     public String getNome() {

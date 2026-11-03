@@ -22,4 +22,15 @@ public class ProdutoFisico extends Produto{
     public double getTaxaFrete() {
         return taxaFrete;
     }
+
+    @Override
+    public void exibirDetalhes(){
+        System.out.println(" --- Produto Fisico ---");
+        System.out.println("Nome: " + getNome());
+        System.out.println("Preco Base: R$ " + getPrecoBase());
+        System.out.println("Peso: " + getPeso() + " KG");
+        System.out.println("Taxa Frete: R$ " + getTaxaFrete());
+        System.out.println("Preco Final: R$ " + calcularPrecoFinal());
+        System.out.println(" --------------- ");
+    }
 }

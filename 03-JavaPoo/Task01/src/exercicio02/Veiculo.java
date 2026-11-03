@@ -18,10 +18,12 @@ public class Veiculo {
     }
 
     public void exibirDetalhes(){
+        System.out.println(" --- Veiculo ---");
         System.out.println("Marca: " + this.marca);
         System.out.println("Modelo: " + this.modelo);
         System.out.println("Ano: " + this.anoFabricacao);
         System.out.println("Preco Base: R$ " + this.precoBase);
+        System.out.println(" --------------- ");
     }
 
     public String getMarca() {

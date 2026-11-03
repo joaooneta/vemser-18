@@ -3,7 +3,7 @@ package exercicio04;
 public class ContaBancaria {
     private String titular;
     private int numeroDaConta;
-    private double saldo;
+    protected double saldo;
 
     public ContaBancaria(String titular, int numeroDaConta, double saldo) {
         this.titular = titular;

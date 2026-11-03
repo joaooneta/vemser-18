@@ -8,7 +8,7 @@ public class Arqueiro extends Personagem{
     }
 
     @Override
-    public int atacar(int dano){
+    public void atacar(Personagem alvo, int dano){
         Random random = new Random();
 
         int chanceCritico = random.nextInt(100);
@@ -17,10 +17,10 @@ public class Arqueiro extends Personagem{
 
         if(foiCritico){
             int danoCritico = dano + (3 * getNivel());
-            System.out.println("Dano critico: " + danoCritico);
-            return danoCritico;
+            System.out.println("Dano critico! o " + this.getNome() +  " casou " + danoCritico + " de dano ao alvo: " + alvo.getNome());
+            alvo.receberDano(danoCritico);
         }else{
-            return super.atacar(dano);
+            super.atacar(alvo, dano);
         }
     }
 }

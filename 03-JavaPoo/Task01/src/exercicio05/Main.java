@@ -43,9 +43,22 @@ public class Main {
                 double tamanhoQuintal = scannerInputUsuario.nextDouble();
                 scannerInputUsuario.nextLine();
 
-                System.out.println("Possui piscina: ");
-                boolean possuiPiscina = scannerInputUsuario.nextBoolean();
-                scannerInputUsuario.nextLine();
+                boolean possuiPiscina = false;
+                boolean entradaValida = false;
+                while(!entradaValida){
+                    System.out.println("Insira s(sim) ou n(nao) para a presenca de piscina: ");
+                    String entradaTemPiscina = scannerInputUsuario.nextLine().trim().toLowerCase();
+
+                    if(entradaTemPiscina.equals("s")){
+                        possuiPiscina = true;
+                        entradaValida = true;
+                    }else if(entradaTemPiscina.equals("n")){
+                        possuiPiscina = false;
+                        entradaValida = true;
+                    }else{
+                        System.out.println("Entrada invalida!");
+                    }
+                }
 
                 portfolio[i] = new Casa(endereco, areaTotal, valorBaseAluguel, tamanhoQuintal, possuiPiscina);
             }
@@ -62,5 +75,7 @@ public class Main {
             portfolio[i].exibirDados();
             System.out.println(" ----- ");
         }
+
+        scannerInputUsuario.close();
     }
 }
