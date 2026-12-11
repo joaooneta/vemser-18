@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>PlenaVida - Contato</title>
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link"
+      >Pular para o conteúdo principal</a
+    >
+
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="header__brand">
+          <img
+            src="img/logo.svg"
+            alt=""
+            width="36"
+            height="36"
+            class="header__logo"
+            aria-hidden="true"
+          />
+          <span>PlenaVida</span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Início</a></li>
+            <li>
+              <a href="planos.html" class="nav__link">Planos e Coberturas</a>
+            </li>
+            <li>
+              <a href="contato.html" class="nav__link" aria-current="page"
+                >Cotação e Atendimento</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div
+          class="a11y-bar"
+          role="region"
+          aria-label="Controles de acessibilidade"
+        >
+          <button
+            type="button"
+            id="btn-font-decrease"
+            class="a11y-bar__button"
+            aria-label="Diminuir tamanho da fonte"
+          >
+            A-
+          </button>
+          <button
+            type="button"
+            id="btn-font-increase"
+            class="a11y-bar__button"
+            aria-label="Aumentar tamanho da fonte"
+          >
+            A+
+          </button>
+          <button
+            type="button"
+            id="btn-contrast"
+            class="a11y-bar__button"
+            aria-pressed="false"
+          >
+            Alto Contraste
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <section class="section" aria-labelledby="titulo-contato">
+        <div class="container">
+          <h1 id="titulo-contato" class="hero__title">Cotação e Atendimento</h1>
+          <p class="section__intro">
+            Preencha os dados abaixo para receber uma proposta ou suporte da
+            nossa equipe.
+          </p>
+
+          <form action="#" method="post" class="form">
+            <fieldset class="form__fieldset">
+              <legend class="form__legend">Dados do Solicitante</legend>
+
+              <div class="form__group">
+                <label for="nome" class="form__label"
+                  >Nome completo (obrigatório)</label
+                >
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  class="form__input"
+                  autocomplete="name"
+                  minlength="3"
+                  required
+                  aria-required="true"
+                  aria-describedby="dica-nome"
+                />
+                <small id="dica-nome" class="form__hint"
+                  >Informe nome e sobrenome.</small
+                >
+              </div>
+
+              <div class="form__group">
+                <label for="email" class="form__label"
+                  >E-mail (obrigatório)</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form__input"
+                  autocomplete="email"
+                  inputmode="email"
+                  required
+                  aria-required="true"
+                />
+              </div>
+
+              <div class="form__group">
+                <label for="telefone" class="form__label"
+                  >Telefone com DDD (obrigatório)</label
+                >
+                <input
+                  type="tel"
+                  id="telefone"
+                  name="telefone"
+                  class="form__input"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  pattern="\(\d{2}\)\s?\d{4,5}-\d{4}"
+                  placeholder="(51) 99999-9999"
+                  required
+                  aria-required="true"
+                  aria-describedby="dica-tel"
+                />
+                <small id="dica-tel" class="form__hint"
+                  >Formato: (51) 99999-9999.</small
+                >
+              </div>
+            </fieldset>
+
+            <fieldset class="form__fieldset">
+              <legend class="form__legend">Modalidade do Plano</legend>
+
+              <div class="form__radio-group">
+                <input
+                  type="radio"
+                  id="mod-individual"
+                  name="modalidade"
+                  value="individual"
+                  class="form__radio"
+                  required
+                />
+                <label for="mod-individual">Individual</label>
+              </div>
+
+              <div class="form__radio-group">
+                <input
+                  type="radio"
+                  id="mod-familiar"
+                  name="modalidade"
+                  value="familiar"
+                  class="form__radio"
+                />
+                <label for="mod-familiar">Familiar</label>
+              </div>
+
+              <div class="form__radio-group">
+                <input
+                  type="radio"
+                  id="mod-empresarial"
+                  name="modalidade"
+                  value="empresarial"
+                  class="form__radio"
+                />
+                <label for="mod-empresarial">Empresarial</label>
+              </div>
+            </fieldset>
+
+            <div class="form__group">
+              <label for="mensagem" class="form__label"
+                >Mensagem ou dúvida</label
+              >
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="4"
+                class="form__textarea"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="button">Enviar Solicitação</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <strong>PlenaVida Saúde Ltda.</strong>
+          <p>
+            Registro ANS nº 000000 | Ouvidoria:
+            <a href="tel:08007004321">0800 700 4321</a>
+          </p>
+        </div>
+        <div>
+          <p>
+            &copy; <span id="current-year">2026</span> PlenaVida Saúde. Todos os
+            direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>

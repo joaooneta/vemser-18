@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>PlenaVida - Home</title>
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link"
+      >Pular para o conteúdo principal</a
+    >
+
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="header__brand" aria-current="page">
+          <img
+            src="img/logo.svg"
+            alt=""
+            width="36"
+            height="36"
+            class="header__logo"
+            aria-hidden="true"
+          />
+          <span>PlenaVida</span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <ul class="nav__list">
+            <li>
+              <a href="index.html" class="nav__link" aria-current="page"
+                >Início</a
+              >
+            </li>
+            <li>
+              <a href="planos.html" class="nav__link">Planos e Coberturas</a>
+            </li>
+            <li>
+              <a href="contato.html" class="nav__link">Cotação e Atendimento</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div
+          class="a11y-bar"
+          role="region"
+          aria-label="Controles de acessibilidade"
+        >
+          <button
+            type="button"
+            id="btn-font-decrease"
+            class="a11y-bar__button"
+            aria-label="Diminuir tamanho da fonte"
+          >
+            A-
+          </button>
+          <button
+            type="button"
+            id="btn-font-increase"
+            class="a11y-bar__button"
+            aria-label="Aumentar tamanho da fonte"
+          >
+            A+
+          </button>
+          <button
+            type="button"
+            id="btn-contrast"
+            class="a11y-bar__button"
+            aria-pressed="false"
+          >
+            Alto Contraste
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <section class="hero" aria-labelledby="titulo-principal">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <h1 id="titulo-principal" class="hero__title">
+              Planos de saúde com transparência e acesso digital
+            </h1>
+            <p class="hero__text">
+              Cobertura médica individual, familiar e empresarial com regras
+              claras de carência e atendimento 24 horas.
+            </p>
+            <div class="hero__actions">
+              <a href="planos.html" class="button">Ver planos e carências</a>
+              <a href="contato.html" class="button button--outline"
+                >Solicitar cotação</a
+              >
+            </div>
+          </div>
+
+          <figure class="hero__media">
+            <img
+              id="banner-img"
+              src="img/banner-atendimento.jpeg"
+              alt="Médica atendendo paciente em consultório iluminado"
+              width="500"
+              height="330"
+              class="hero__image"
+            />
+            <figcaption class="hero__caption">
+              <span>Atendimento humanizado na rede credenciada PlenaVida.</span>
+              <button
+                type="button"
+                id="btn-img-filter"
+                class="a11y-bar__button"
+                aria-pressed="false"
+              >
+                Ajustar contraste da imagem
+              </button>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titulo-diferenciais">
+        <div class="container">
+          <h2 id="titulo-diferenciais" class="section__title">
+            Diferenciais da PlenaVida Saúde
+          </h2>
+          <div class="section__grid">
+            <article class="card">
+              <h3 class="card__title">Telemedicina 24h</h3>
+              <p class="card__text">
+                Pronto-atendimento digital sem sair de casa para consultas
+                clínicas e orientações.
+              </p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Carências Objetivas</h3>
+              <p class="card__text">
+                Prazos alinhados às normas da ANS, sem cláusulas ocultas no
+                contrato.
+              </p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Rede Credenciada</h3>
+              <p class="card__text">
+                Hospitais, clínicas e laboratórios de diagnóstico com
+                agendamento rápido.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" aria-labelledby="titulo-canais">
+        <div class="container">
+          <h2 id="titulo-canais" class="section__title">
+            Atendimento e Emergência
+          </h2>
+          <div class="section__grid">
+            <article class="card">
+              <h3 class="card__title">Urgência e Emergência 24h</h3>
+              <p class="card__text">
+                Telefone gratuito: <a href="tel:08007001234">0800 700 1234</a>
+              </p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Central do Beneficiário</h3>
+              <p class="card__text">
+                Autorizações e boletos:
+                <a href="tel:08007005678">0800 700 5678</a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <strong>PlenaVida Saúde Ltda.</strong>
+          <p>
+            Registro ANS nº 000000 | Ouvidoria:
+            <a href="tel:08007004321">0800 700 4321</a>
+          </p>
+        </div>
+        <div>
+          <p>
+            &copy; <span id="current-year">2026</span> PlenaVida Saúde. Todos os
+            direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
