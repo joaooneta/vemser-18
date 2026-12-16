@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pet de Aluguel - Agende 1 hora de passeio e companhia com um cachorro."
+    />
+    <title>Pet de Aluguel | Agende seu passeio</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://dog.ceo" />
+    <link rel="preconnect" href="https://images.dog.ceo" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page">
+    <a href="#main-content" class="skip-link"
+      >Pular para o conteúdo principal</a
+    >
+
+    <header class="header">
+      <div class="header__container">
+        <div class="header__brand">
+          <svg
+            class="header__logo"
+            viewBox="0 0 64 64"
+            width="32"
+            height="32"
+            aria-hidden="true"
+            fill="currentColor"
+          >
+            <ellipse cx="32" cy="43" rx="14" ry="11" />
+            <circle cx="15" cy="27" r="6" />
+            <circle cx="26" cy="18" r="6.5" />
+            <circle cx="38" cy="18" r="6.5" />
+            <circle cx="49" cy="27" r="6" />
+          </svg>
+          <h1 class="header__title">Pet de Aluguel</h1>
+        </div>
+
+        <nav class="a11y-bar" aria-label="Ferramentas de acessibilidade">
+          <button
+            type="button"
+            class="a11y-bar__btn"
+            id="btn-font-dec"
+            aria-label="Diminuir fonte"
+          >
+            A-
+          </button>
+          <button
+            type="button"
+            class="a11y-bar__btn"
+            id="btn-font-reset"
+            aria-label="Tamanho de fonte padrão"
+          >
+            A
+          </button>
+          <button
+            type="button"
+            class="a11y-bar__btn"
+            id="btn-font-inc"
+            aria-label="Aumentar fonte"
+          >
+            A+
+          </button>
+          <button
+            type="button"
+            class="a11y-bar__btn a11y-bar__btn--contrast"
+            id="btn-contrast"
+            aria-pressed="false"
+          >
+            Alto Contraste
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="main">
+      <section class="intro" aria-labelledby="intro-heading">
+        <div class="intro__content">
+          <h2 id="intro-heading" class="intro__title">
+            Alugue 1 hora de pura alegria
+          </h2>
+          <p class="intro__text">
+            Escolha um companheiro disponível agora e agende seu horário direto
+            pelo WhatsApp.
+          </p>
+        </div>
+        <button type="button" class="btn btn--secondary" id="btn-refresh">
+          Ver outros cães
+        </button>
+      </section>
+
+      <div id="status-msg" class="sr-only" aria-live="polite"></div>
+
+      <section class="catalog" aria-label="Cães disponíveis para aluguel">
+        <div class="catalog__grid" id="pet-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__text">
+        Pet de Aluguel &copy; 2026 — Passeios monitorados de 1 hora.
+      </p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

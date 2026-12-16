@@ -1,0 +1,330 @@
+:root {
+  --font-size-base: 100%;
+  --color-bg: #f8f9fa;
+  --color-surface: #ffffff;
+  --color-text: #1a1d20;
+  --color-text-muted: #495057;
+  --color-primary: #b02a37;
+  --color-primary-hover: #8a1f2a;
+  --color-whatsapp: #146c43;
+  --color-whatsapp-hover: #0f5132;
+  --color-border: #dee2e6;
+  --color-focus: #0d6efd;
+  --radius: 0.5rem;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.page--high-contrast {
+  --color-bg: #000000;
+  --color-surface: #000000;
+  --color-text: #ffffff;
+  --color-text-muted: #ffff00;
+  --color-primary: #ffff00;
+  --color-primary-hover: #e6e600;
+  --color-whatsapp: #00ff66;
+  --color-whatsapp-hover: #00cc52;
+  --color-border: #ffffff;
+  --color-focus: #00ffff;
+  --shadow: none;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--font-size-base);
+}
+
+body.page {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  background: var(--color-primary);
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  z-index: 100;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.header {
+  background-color: var(--color-surface);
+  border-bottom: 2px solid var(--color-border);
+  padding: 1rem;
+}
+
+.header__container {
+  max-width: 72rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.header__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.header__logo {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.header__title {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.a11y-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.a11y-bar__btn {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.a11y-bar__btn:hover {
+  border-color: var(--color-primary);
+}
+
+.a11y-bar__btn--contrast[aria-pressed="true"] {
+  background-color: var(--color-primary);
+  color: #000000;
+  border-color: var(--color-primary);
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.intro__title {
+  margin: 0 0 0.25rem;
+  font-size: 1.375rem;
+}
+
+.intro__text {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.625rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: var(--radius);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn--secondary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn--secondary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.page--high-contrast .btn--secondary {
+  color: #000000;
+}
+
+.btn--whatsapp {
+  width: 100%;
+  background-color: var(--color-whatsapp);
+  color: #ffffff;
+}
+
+.btn--whatsapp:hover {
+  background-color: var(--color-whatsapp-hover);
+}
+
+.page--high-contrast .btn--whatsapp {
+  color: #000000;
+}
+
+.catalog__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.pet-card {
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.pet-card__media {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: #2b3035;
+  overflow: hidden;
+}
+
+.pet-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pet-card__body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.75rem;
+}
+
+.pet-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.pet-card__name {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.pet-card__price {
+  font-weight: 700;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.pet-card__breed {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  text-transform: capitalize;
+}
+
+.pet-card__slot {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+.pet-card__footer {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.error-box {
+  padding: 1.5rem;
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  text-align: center;
+}
+
+.footer {
+  border-top: 2px solid var(--color-border);
+  background-color: var(--color-surface);
+  padding: 1.25rem 1rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.footer__text {
+  margin: 0;
+}
+
+@media (min-width: 40rem) {
+  .header__container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .intro {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .catalog__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 64rem) {
+  .catalog__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
